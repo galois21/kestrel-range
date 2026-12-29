@@ -1,0 +1,12 @@
+/*
+!/.gitignore
+!/.makefun/
+/.makefun/*
+!/.makefun/owner.json
+!/LICENSE
+!/README.md
+!/avatar.png
+!/main.py
+!/PREDICTED.json
+!/kestrel.py
+!/test_kestrel.py
